@@ -4,7 +4,7 @@ const cors = require('cors');
 const path = require('path');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8080;
 
 // Middleware
 app.use(cors());
@@ -48,7 +48,8 @@ app.use((err, req, res, next) => {
 });
 
 // Start server
-app.listen(PORT, () => {
-    console.log(`🏔️  AegisNet server running on http://localhost:${PORT}`);
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`🏔️  AegisNet server running on port ${PORT}`);
     console.log(`📚 The Unified Digital Citadel is now online`);
+    console.log(`📊 Connected to AegisNet database`);
 });
