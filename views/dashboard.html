@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AegisNet</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>🏔️ AegisNet</h2>
+                <p id="userRole"></p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#overview" class="nav-item active" data-section="overview">
+                    <span>📊</span> Overview
+                </a>
+                <a href="#grievances" class="nav-item" data-section="grievances">
+                    <span>📢</span> Grievances
+                </a>
+                <a href="#courses" class="nav-item" data-section="courses">
+                    <span>📚</span> Courses
+                </a>
+                <a href="#opportunities" class="nav-item" data-section="opportunities">
+                    <span>💼</span> Opportunities
+                </a>
+                <a href="#tasks" class="nav-item student-only" data-section="tasks">
+                    <span>✅</span> My Tasks
+                </a>
+                <a href="#rides" class="nav-item" data-section="rides">
+                    <span>🚗</span> Ride Sharing
+                </a>
+                <a href="#gigs" class="nav-item" data-section="gigs">
+                    <span>💰</span> Freelance
+                </a>
+                <a href="#lostfound" class="nav-item" data-section="lostfound">
+                    <span>🔍</span> Lost & Found
+                </a>
+                <a href="#forum" class="nav-item" data-section="forum">
+                    <span>💬</span> Forum
+                </a>
+                <a href="#locations" class="nav-item" data-section="locations">
+                    <span>🗺️</span> Campus Map
+                </a>
+                <a href="#clubs" class="nav-item" data-section="clubs">
+                    <span>🎭</span> Clubs
+                </a>
+                <a href="#announcements" class="nav-item" data-section="announcements">
+                    <span>📣</span> Announcements
+                </a>
+                <a href="#admin" class="nav-item admin-only" data-section="admin">
+                    <span>⚙️</span> Admin Panel
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="btn btn-outline btn-block">Logout</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h1 id="sectionTitle">Dashboard</h1>
+                <div class="user-info">
+                    <span id="userName"></span>
+                </div>
+            </header>
+
+            <div id="contentArea" class="content-area">
+                <!-- Dynamic content loaded here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="/js/dashboard.js"></script>
+</body>
+
+</html>

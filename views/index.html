@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AegisNet - The Unified Digital Citadel of Campus Life</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Animated Background Layers -->
+    <div class="mountain-bg">
+        <div class="mountain-layer layer-1"></div>
+        <div class="mountain-layer layer-2"></div>
+        <div class="mountain-layer layer-3"></div>
+    </div>
+
+    <!-- Glass Effect Navbar -->
+    <nav class="glass-navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-mountain"></i>
+                <h1>AegisNet</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link"><i class="fas fa-th"></i> Features</a>
+                <a href="#credentials" class="nav-link"><i class="fas fa-key"></i> Test Login</a>
+                <a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a>
+                <a href="/login" class="btn btn-outline"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="/register" class="btn btn-primary"><i class="fas fa-user-plus"></i> Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animations -->
+    <section class="hero-section">
+        <div class="hero-content animate-slide-up">
+            <h1 class="hero-title">
+                <span class="gradient-text">AegisNet</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-in">The Unified Digital Citadel of Campus Life</p>
+            <p class="hero-description animate-fade-in">
+                Empowering IIT Mandi with 7 integrated pillars for seamless campus management
+            </p>
+            <div class="hero-buttons animate-fade-in">
+                <a href="/register" class="btn btn-large btn-primary">
+                    <i class="fas fa-rocket"></i> Get Started
+                </a>
+                <a href="#features" class="btn btn-large btn-outline">
+                    <i class="fas fa-compass"></i> Explore Features
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Test Credentials Section -->
+    <section id="credentials" class="credentials-section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <i class="fas fa-key"></i> Test Credentials
+            </h2>
+            <p class="section-subtitle">Use these credentials to explore different user roles</p>
+
+            <div class="credentials-grid">
+                <div class="credential-card glass-effect animate-on-scroll">
+                    <div class="credential-icon admin-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Admin</h3>
+                    <div class="credential-info">
+                        <p><i class="fas fa-envelope"></i> admin@iitmandi.ac.in</p>
+                        <p><i class="fas fa-lock"></i> admin123</p>
+                    </div>
+                    <span class="role-badge admin-badge">Full Access</span>
+                </div>
+
+                <div class="credential-card glass-effect animate-on-scroll">
+                    <div class="credential-icon faculty-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Faculty</h3>
+                    <div class="credential-info">
+                        <p><i class="fas fa-envelope"></i> faculty@iitmandi.ac.in</p>
+                        <p><i class="fas fa-lock"></i> faculty123</p>
+                    </div>
+                    <span class="role-badge faculty-badge">Faculty Portal</span>
+                </div>
+
+                <div class="credential-card glass-effect animate-on-scroll">
+                    <div class="credential-icon student-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Student</h3>
+                    <div class="credential-info">
+                        <p><i class="fas fa-envelope"></i> student@students.iitmandi.ac.in</p>
+                        <p><i class="fas fa-lock"></i> student123</p>
+                    </div>
+                    <span class="role-badge student-badge">Student Access</span>
+                </div>
+
+                <div class="credential-card glass-effect animate-on-scroll">
+                    <div class="credential-icon authority-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Authority</h3>
+                    <div class="credential-info">
+                        <p><i class="fas fa-envelope"></i> authority@iitmandi.ac.in</p>
+                        <p><i class="fas fa-lock"></i> authority123</p>
+                    </div>
+                    <span class="role-badge authority-badge">Authority Panel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section - The Seven Pillars -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <i class="fas fa-layer-group"></i> The Seven Pillars
+            </h2>
+            <p class="section-subtitle">Comprehensive campus management in one unified platform</p>
+
+            <div class="features-grid">
+                <div class="feature-card glass-effect animate-on-scroll hover-lift">
+                    <div class="feature-icon gradient-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Identity & Governance</h3>
+                    <p>Secure role-based authentication with admin dashboard and comprehensive access control</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> JWT Authentication</li>
+                        <li><i class="fas fa-check"></i> RBAC System</li>
+                        <li><i class="fas fa-check"></i> Activity Logs</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card glass-effect animate-on-scroll hover-lift">
+                    <div class="feature-icon gradient-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Voice (Grievances)</h3>
+                    <p>Transparent grievance management with real-time tracking and resolution workflow</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Image Upload</li>
+                        <li><i class="fas fa-check"></i> Priority Tagging</li>
+                        <li><i class="fas fa-check"></i> Status Tracking</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card glass-effect animate-on-scroll hover-lift">
+                    <div class="feature-icon gradient-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Fate (Academic Mastery)</h3>
+                    <p>Course management, study materials repository, and academic calendar in one place</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Course Materials</li>
+                        <li><i class="fas fa-check"></i> Credit Calculator</li>
+                        <li><i class="fas fa-check"></i> Attendance Tracker</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card glass-effect animate-on-scroll hover-lift">
+                    <div class="feature-icon gradient-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Opportunity</h3>
+                    <p>Connect with faculty-led research and internship opportunities seamlessly</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Internship Portal</li>
+                        <li><i class="fas fa-check"></i> Resume Upload</li>
+                        <li><i class="fas fa-check"></i> Application Tracking</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card glass-effect animate-on-scroll hover-lift">
+                    <div class="feature-icon gradient-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>The Commons</h3>
+                    <p>Ride-sharing, freelance marketplace, and lost & found portal</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Ride Sharing</li>
+                        <li><i class="fas fa-check"></i> Freelance Gigs</li>
+                        <li><i class="fas fa-check"></i> Lost & Found</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card glass-effect animate-on-scroll hover-lift">
+                    <div class="feature-icon gradient-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Connection</h3>
+                    <p>Discussion forums, campus navigation, and emergency SOS system</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Discussion Forum</li>
+                        <li><i class="fas fa-check"></i> Campus Map</li>
+                        <li><i class="fas fa-check"></i> SOS Emergency</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card glass-effect animate-on-scroll hover-lift">
+                    <div class="feature-icon gradient-icon">
+                        <i class="fas fa-theater-masks"></i>
+                    </div>
+                    <h3>The Spirit</h3>
+                    <p>Club management and university-wide announcement system</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Club Portal</li>
+                        <li><i class="fas fa-check"></i> Event Management</li>
+                        <li><i class="fas fa-check"></i> Announcements</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card glass-effect animate-on-scroll hover-lift">
+                    <div class="feature-icon gradient-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Scholar's Ledger</h3>
+                    <p>Personal task manager for tracking academic goals and project milestones</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Task Management</li>
+                        <li><i class="fas fa-check"></i> Deadline Tracking</li>
+                        <li><i class="fas fa-check"></i> Progress Monitor</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Section -->
+    <section class="innovation-section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">
+                <i class="fas fa-lightbulb"></i> Smart Features
+            </h2>
+            <div class="innovation-grid">
+                <div class="innovation-card animate-on-scroll">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Real-time insights and trend analysis</p>
+                </div>
+                <div class="innovation-card animate-on-scroll">
+                    <i class="fas fa-robot"></i>
+                    <h3>AI-Powered</h3>
+                    <p>Smart categorization and recommendations</p>
+                </div>
+                <div class="innovation-card animate-on-scroll">
+                    <i class="fas fa-bell"></i>
+                    <h3>Smart Notifications</h3>
+                    <p>Never miss important updates</p>
+                </div>
+                <div class="innovation-card animate-on-scroll">
+                    <i class="fas fa-lock"></i>
+                    <h3>Secure & Private</h3>
+                    <p>Enterprise-grade security</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="animate-on-scroll">Ready to Transform Campus Life?</h2>
+            <p class="animate-on-scroll">Join the digital revolution at IIT Mandi</p>
+            <div class="cta-buttons animate-on-scroll">
+                <a href="/register" class="btn btn-large btn-primary">
+                    <i class="fas fa-rocket"></i> Create Account
+                </a>
+                <a href="/login" class="btn btn-large btn-outline">
+                    <i class="fas fa-sign-in-alt"></i> Sign In
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Contact -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3><i class="fas fa-mountain"></i> AegisNet</h3>
+                    <p>The Unified Digital Citadel of Campus Life</p>
+                    <p>Building the future of IIT Mandi's digital ecosystem</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4><i class="fas fa-link"></i> Quick Links</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#credentials">Test Login</a></li>
+                        <li><a href="/login">Sign In</a></li>
+                        <li><a href="/register">Register</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4><i class="fas fa-envelope"></i> Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> IIT Mandi, Himachal Pradesh</li>
+                        <li><i class="fas fa-phone"></i> +91-XXXX-XXXXXX</li>
+                        <li><i class="fas fa-envelope"></i> support@aegisnet.iitmandi.ac.in</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4><i class="fas fa-share-alt"></i> Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 AegisNet - Built with <i class="fas fa-heart"></i> for IIT Mandi</p>
+                <p>Uniting the citadel, one pillar at a time</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+
+</html>
